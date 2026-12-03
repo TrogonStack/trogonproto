@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/TrogonStack/trogonproto/compare/v0.1.1...v0.1.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* Regenerate the Go bindings from the current protos ([#19](https://github.com/TrogonStack/trogonproto/issues/19)) ([9af0420](https://github.com/TrogonStack/trogonproto/commit/9af0420ba4d2745e58bd872f6515ec4d2db443bc))
+
 ## [0.1.1](https://github.com/TrogonStack/trogonproto/compare/v0.1.0...v0.1.1) (2026-05-06)
 
 
