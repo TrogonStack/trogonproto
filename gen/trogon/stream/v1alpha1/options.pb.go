@@ -26,7 +26,7 @@ const (
 // EnumValueOptions defines enum-value-level options for stream identity prefixes.
 type EnumValueOptions struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
-	// The stream prefix for this aggregate (e.g., "order", "account", "fanid").
+	// The stream prefix for this aggregate (e.g., "order", "account", "invoice").
 	Prefix string `protobuf:"bytes,1,opt,name=prefix,proto3" json:"prefix,omitempty"`
 	// Separator between prefix and identity value. Defaults to ":" if not set.
 	Separator     *string `protobuf:"bytes,2,opt,name=separator,proto3,oneof" json:"separator,omitempty"`
