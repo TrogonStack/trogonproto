@@ -26,7 +26,7 @@ const (
 // EnumValueOptions defines enum-value-level options for object ID types.
 type EnumValueOptions struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
-	// The object type prefix for this ID (e.g., "review", "order", "fanid").
+	// The object type prefix for this ID (e.g., "review", "order", "invoice").
 	ObjectType string `protobuf:"bytes,1,opt,name=object_type,json=objectType,proto3" json:"object_type,omitempty"`
 	// Separator between prefix and id value. Defaults to "_" if not set.
 	Separator     *string `protobuf:"bytes,2,opt,name=separator,proto3,oneof" json:"separator,omitempty"`
